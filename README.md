@@ -27,7 +27,7 @@ Profile With Token → gửi token trong header Authorization → truy cập th�
 
 Token Unexpired → token còn hạn → profile trả về kết quả đúng.
 
-Token Expired → sửa expiresIn: '10s', login để lấy token mới, chờ hết hạn → gọi lại API → server báo lỗi hết hạn.
+Token Expired → sửa expiresIn: '30s', login để lấy token mới, chờ hết hạn → gọi lại API → server báo lỗi hết hạn.
 
 ## 📸 Kết quả test
 
@@ -43,8 +43,11 @@ Token Expired → sửa expiresIn: '10s', login để lấy token mới, chờ h
 ### 4. Profile With Token
 ![Profile With Token](img/profilewithtoken.png)
 
-### 5. Token Unexpired (còn hạn)
+### 5. Sửa hạn Token (routes/auth.js)
+![Token Fixed](img/token30secs.png)
+
+### 6. Token Unexpired (còn hạn)
 ![Unexpired Token](img/unexpiredtoken.png)
 
-### 6. Token Expired (hết hạn)
+### 7. Token Expired (hết hạn)
 ![Expired Token](img/expiredtoken.png)
